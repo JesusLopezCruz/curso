@@ -1,0 +1,42 @@
+
+img{
+    width: 5%;
+}
+
+summary::marker {
+    content: "";
+  }
+
+nav{
+    z-index: 100;
+}
+
+/**********************************************  contenedor  ***************/
+.contenedor_1{
+    border: 1px solid red;
+    padding: 10px;
+}
+
+.contenedor_2{
+    border: 1px solid blue;
+        padding: 10px;
+}
+
+/**************************************  menu desplegable  ***********************/
+.dropdown {
+  position: relative;
+  z-index: 100;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 130px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  padding: 12px 16px;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
